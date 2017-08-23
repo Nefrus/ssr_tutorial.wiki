@@ -36,4 +36,4 @@ sspanel orvice 原版：https://github.com/orvice/ss-panel/tree/master
 sspanelv3 赵大魔改版：https://github.com/esdeathlove/ss-panel-v3-mod/tree/new_master
 
 sspanelv3 各平台客户端：https://github.com/esdeathlove/panel-download
-赵大后端 supervisord 段落待修正，实际搭建时按这个设置会无法输出日志
+`赵大后端 supervisord 段落待修正，实际搭建时按这个设置会无法输出日志`
